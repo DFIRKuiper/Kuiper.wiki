@@ -43,7 +43,7 @@ by default it will use the IP address [127.0.0.1] and port [9200]
 ...
 # ============ Elasticsearch
 ElasticSearch:
-  IP    : 127.0.0.1
+  IP    : 0.0.0.0
   PORT  : 9200
 ...
 ~~~
@@ -70,7 +70,7 @@ The following section store the default paths used by **Kuiper**,
 # ============ configuration of directories on the platform
 # it is preferable to not change these settings (except platform_folder)  
 Directories:
-  platform_folder: &platform_folder   ./Kuiper                          # main folder
+  platform_folder: &platform_folder   "./"                              # main folder
   app_folder: &app_folder             [*platform_folder, /app]          # application files folder
   app_parsers:                        [*platform_folder, /app/parsers]  # parsers folder
   artifacts_upload:                   [*platform_folder, /files]        # uploaded artifacts folders  
