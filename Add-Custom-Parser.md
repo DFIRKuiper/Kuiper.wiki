@@ -34,7 +34,7 @@ The field path contains the data json path, example of Windows Events
 
 5.	**Interface Function**: this function will be called to parse provided file row data, fill on the field the filename and the function name, example (srum_interface.SRUM_interface)
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser5.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser5_2.png?raw=true)
 
 *Note*: this function should return a list of json “[{…},{…},{…}]”, each json represent a record on the database, if there is no records return empty list “[]”, if parser failed return (None). The function should have two parameters (file: path of the file to be parsed, parser: is the parser name). In addition, each Json record on the returned list should include a field named (@timestamp) which will be used on the timeline artifact browser pages.
 
