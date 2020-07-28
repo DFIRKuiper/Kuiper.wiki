@@ -9,32 +9,32 @@ A parser is a script used to read a row data (artifacts) to parse it and return 
 
 To list all parsers, go to (Administrator Panel -> Configuration) then click the (Parsers) tab.
 
-![parsers.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/parsers.png?raw=true)
+![parsers.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/parsers_list.png?raw=true)
 
 
 ### 2. Add New Parser
 In parser page, click on the (+) button.
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/add_parser.png?raw=true)
 
 Fill the input fields as following:
 1.	**Parser Name**: make sure it does not contain spaces or special characters, only (letters, numbers, _)
 2.	**Parser Description**
 3.	**Parser File**: select the list of files and compress it in a zip file and upload it, make sure the files on the zip file directly not inside a folder.
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser2.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/parser_zip_content.png?raw=true)
 
 4.	**Parser Important Fields**: here you can select multiple fields that will show on the (browser artifacts) page.
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser3.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/browser_artifacts_important_fields.png?raw=true)
 
 The field path contains the data json path, example of Windows Events
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser4.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/add_parser_importants_fields.png?raw=true)
 
 5.	**Interface Function**: this function will be called to parse provided file row data, fill on the field the filename and the function name, example (srum_interface.SRUM_interface)
 
-![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/add_parser5_2.png?raw=true)
+![addparser.png](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/add_parser_interface_function.png?raw=true)
 
 *Note*: this function should return a list of json “[{…},{…},{…}]”, each json represent a record on the database, if there is no records return empty list “[]”, if parser failed return (None). The function should have two parameters (file: path of the file to be parsed, parser: is the parser name). In addition, each Json record on the returned list should include a field named (@timestamp) which will be used on the timeline artifact browser pages.
 
