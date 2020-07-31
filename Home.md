@@ -73,9 +73,9 @@ With a large number of cases and a large number of team members, it becomes hard
 # Examples
 
 **Create cases and upload artifacts**
-![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/create_case.gif?raw=true)
+![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/create_case_upload_machines.gif?raw=true)
 
-**Analysis example in Kuiper**
+**Investigate parsed artifacts in Kuiper**
 ![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/analysis.gif?raw=true)
 
 
