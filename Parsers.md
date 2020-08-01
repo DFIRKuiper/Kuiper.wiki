@@ -28,7 +28,7 @@ ProfileList         	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 Recyclebin          	|Custom by Muteb Alqahtani
 RUA                 	|[davidpany](https://github.com/davidpany/WMI_Forensics)
 RunMRU              	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
-sccm_parser         	|Custom by Muteb Alqahtani
+sccm_parser         	|Custom by Muteb Alqahtani & [AbdulRhman Alfaifi](https://twitter.com/A__ALFAIFI)
 Scheduled Tasks     	|Custom by Muteb Alqahtani
 Services            	|Custom by Saleh Muhaysin
 Shellbags           	|[Willi Ballenthin](https://github.com/williballenthin/shellbags)
@@ -42,7 +42,7 @@ TypedUrls           	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 Uninstall           	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 UserAssist          	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 UsnJrnl             	|[PoorBillionaire](https://github.com/PoorBillionaire/USN-Journal-Parser)
-WER                 	|Custom by Muteb Alqahtani
+WER                 	|Custom by Muteb Alqahtani & [AbdulRhman Alfaifi](https://twitter.com/A__ALFAIFI)
 WMI_Persistence     	|[davidpany](https://github.com/davidpany/WMI_Forensics)
 WordWheelQuery      	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 
