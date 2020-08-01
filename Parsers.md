@@ -11,15 +11,14 @@ CSV                 | Custom by Saleh Muhaysin
 Recyclebin          | Custom by Muteb Alqahtani
 Scheduled Tasks     | Custom by Muteb Alqahtani
 Prefetch            | [MBromiley](https://github.com/bromiley/tools/tree/master/win10_prefetch)
-Windows Events      | [dgunter](https://github.com/dgunter/evtxtoelk)
+Events              | [Omer BenAmram](https://github.com/omerbenamram/evtx)
 Amcache	            | [Willi Ballenthin](https://github.com/williballenthin/python-registry/blob/master/samples/amcache.py) 
-bits_admin          | [ANSSI](https://github.com/ANSSI-FR/bits_parser)
-Jumplist            | [Bhupendra Singh](https://github.com/Bhupipal/JumpListParser)
-MFT                 | [dkovar](https://github.com/dkovar/analyzeMFT)
+Jumplist            | [Saleh Muhaysin](https://github.com/salehmuhaysin/JumpList_Lnk_Parser)
+MFT_parser          | [Omer BenAmram](https://github.com/omerbenamram/mft)
 RUA                 | [davidpany](https://github.com/davidpany/WMI_Forensics)
 Shellbags           | [Willi Ballenthin](https://github.com/williballenthin/shellbags)
 Shimcache           | [MANDIANT](https://github.com/mandiant/ShimCacheParser)
-Shortcuts           | [HarmJ0y](https://github.com/HarmJ0y/pylnker)
+LNK                 | [Saleh Muhaysin](https://github.com/salehmuhaysin/JumpList_Lnk_Parser)
 UsnJrnl             | [PoorBillionaire](https://github.com/PoorBillionaire/USN-Journal-Parser)
 WMI_Persistence     | [davidpany](https://github.com/davidpany/WMI_Forensics)
 ComputerName        | [Muteb Alqahtani](https://github.com/muteb/RegSkewer)
@@ -42,6 +41,10 @@ MuiCache            | [Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 RunMRU              | [Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 Sysinternals        | [Muteb Alqahtani](https://github.com/muteb/RegSkewer)
 TerminalServerClient| [Muteb Alqahtani](https://github.com/muteb/RegSkewer)
+sccm_parser         | Custom by Muteb Alqahtani
+WER                 | Custom by Muteb Alqahtani
+PowerShellHistory   | Custom by Saleh Muhaysin
+Services            | Custom by Saleh Muhaysin
 
 
 
