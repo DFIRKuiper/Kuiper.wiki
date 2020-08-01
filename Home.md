@@ -76,7 +76,7 @@ With a large number of cases and a large number of team members, it becomes hard
 ![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/create_case_upload_machines.gif?raw=true)
 
 **Investigate parsed artifacts in Kuiper**
-![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/analysis.gif?raw=true)
+![create_cases](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/analysis.gif?raw=true)
 
 
 
