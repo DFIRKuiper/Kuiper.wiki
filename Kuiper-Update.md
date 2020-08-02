@@ -39,7 +39,9 @@ Required [choose one]:
 
 
 
-
+# Release Notes
+To download the PDF release notes for the versions:
+- [Version 2.0.0](https://mega.nz/file/qs9V3YgL#A8H6VEUloyeNnthVV95u_23au4bQwt7RlXPZsJzOYwE) 
 
 
 
