@@ -19,7 +19,7 @@ From the platform go to `Settings > About` then click `Check Update`, there is a
 # Release Notes
 To download the PDF release notes for the versions:
 - [Version 2.0.0](https://mega.nz/file/qs9V3YgL#A8H6VEUloyeNnthVV95u_23au4bQwt7RlXPZsJzOYwE) 
-- [Version 2.0.10](https://mega.nz/file/PkMmgbgK#HJnPoU5TNfAkKToe4IZNuLQonyP9t-g8ItemAEPWYFA)
+- [Version 2.0.10](https://mega.nz/file/Pp1RXCbR#fwFZduDe4NyCmUdll45q_zvHpFAybJWkCwzJOJsoACU)
 
 
 
