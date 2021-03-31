@@ -45,6 +45,11 @@ UsnJrnl             	|[PoorBillionaire](https://github.com/PoorBillionaire/USN-J
 WER                 	|Custom by Muteb Alqahtani & [AbdulRhman Alfaifi](https://twitter.com/A__ALFAIFI)
 WMI_Persistence     	|[davidpany](https://github.com/davidpany/WMI_Forensics)
 WordWheelQuery      	|[Muteb Alqahtani](https://github.com/muteb/RegSkewer)
+IIS_Compare	        |[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Config-Compare)
+IIS_Modules		|[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Modules-Parser)
+IIS_Sites		|[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Sites-Parser)
+RecentFileCache		|[Ahmed Alghamdi](https://github.com/dev-x20/RecentFileCacheParser)
+CertUtilParser		|[AbdulRhman Alfaifi](https://github.com/AbdulRhmanAlfaifi/CryptnetURLCacheParser)
 
 
 
