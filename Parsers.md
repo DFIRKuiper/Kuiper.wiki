@@ -63,6 +63,8 @@ mem_ProcessSID		|[Volatility3](https://github.com/volatilityfoundation/volatilit
 mem_FileScan		|[Volatility3](https://github.com/volatilityfoundation/volatility3)
 mem_envars		|[Volatility3](https://github.com/volatilityfoundation/volatility3)
 mem_info		|[Volatility3](https://github.com/volatilityfoundation/volatility3)
+mem_SSDT		|[Volatility3](https://github.com/volatilityfoundation/volatility3)
+mem_dlllist		|[Volatility3](https://github.com/volatilityfoundation/volatility3)
 IIS_Compare	        |[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Config-Compare)
 IIS_Modules		|[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Modules-Parser)
 IIS_Sites		|[Omar Alabdulwahab](https://github.com/Oalabdulwahab/Ichnaea-IIS-Sites-Parser)
