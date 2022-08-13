@@ -1,25 +1,86 @@
-# Kuiper Update
+# How to Updates Kuiper 
 
-Anayst can check new release for Kuiper from the platform, and update using the python script **Kuiper-update.py**, the current version for running Kuiper stored on the **configuration.yaml** 
+To update Kuiper to a newer version, ensure to take a backup of the important files and folder.
 
-```yaml
-Git:
-    git_url_release : 'https://api.github.com/repos/DFIRKuiper/Kuiper/releases/latest' # url for kuiper to check update
-    k_version       : "v2.0.0"  # current version of kuiper
+#### DB Files
+
+These are important files contains the DB files of Kuiper, the Timeline folder store the previous version of generated Timelines for each case.
+
+```
+elasticsearch/
+mongodb/
+redis/dump.rdb
+kuiper/files/timeline/
 ```
 
-## Check New Updates
+#### Configuration Files
 
-From the platform go to `Settings > About` then click `Check Update`, there is a new release it will show the release number, otherwise will show `Kuiper is up-to-date`
+These files contains all customization for your environment
 
-![about page](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/about_page.png?raw=true)
+```
+.env
+nginx/cert/MyCertificate.crt
+nginx/cert/MyKey.key
+kuiper/configuration.yaml
+kuiper/app/utils/build_timeline/timeline.xlsx
+```
+
+#### Artifacts Files
+
+These files could be removed after processing and if you do not need them any more
+
+```
+kuiper/files/files/
+kuiper/files/raw/
+```
+
+#### Parsers and Timeline Views
+
+If you have custom Parsers or Timeline Views, it will be stored in these folders
+
+```
+kuiper/files/timeline_views/
+kuiper/app/parsers/
+```
+
+#### Temp Files
+
+These files are temporary files and could be removed if not needed
+
+```
+kuiper/files/logs/Kuiper.log
+kuiper/files/logs/system_health/
+kuiper/app/utils/Dracarys/temp_records/
+kuiper/app/parsers/temp/
+kuiper/app/parsers/WinEvents/temp/
+kuiper/app/parsers/MFT_Parser/temp/
+```
+
+## Update Instructions
+
+Before stop the running Kuiper, ensure there are no processing on the server.
+
+![Selection_010](https://github.com/DFIRKuiper/Kuiper/blob/master/img/v2.0.0/Selection_010.png?raw=true)
+
+From Kuiper folder, stop the containers.
+
+```shell
+sudo docker-compose down
+```
+
+In a different folder download the latest version by running the command.
+
+```shell
+git clone https://github.com/DFIRKuiper/Kuiper.git
+```
+
+Now copy and replace all the important files from the old version to the new version, then run the dockers 
+
+```shell
+sudo docker-compose up -d
+```
 
 
-
-# Release Notes
-To download the PDF release notes for the versions:
-- [Version 2.0.0](https://mega.nz/file/qs9V3YgL#A8H6VEUloyeNnthVV95u_23au4bQwt7RlXPZsJzOYwE) 
-- [Version 2.0.10](https://mega.nz/file/Pp1RXCbR#fwFZduDe4NyCmUdll45q_zvHpFAybJWkCwzJOJsoACU)
 
 
 
